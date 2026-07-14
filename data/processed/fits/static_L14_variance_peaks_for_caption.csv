@@ -1,0 +1,3 @@
+metric,L,Delta_phi_peak,peak_value,peak_method
+SvN_var,14,2.40652173932,0.601637743457,raw_discrete_maximum_of_aggregated_data
+S2_var,14,2.167391305,0.487467111476,raw_discrete_maximum_of_aggregated_data

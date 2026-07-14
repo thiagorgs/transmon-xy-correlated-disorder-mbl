@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# Raw or heavy generated data
+raw/
+checkpoints/
+raw_realizations/
+*_raw.csv
+*_traces.csv
+
+# Explicitly keep processed/public assets
+!data/processed/**/*.csv
+!figures/**/*.pdf
+!notebooks/*.ipynb

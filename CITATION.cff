@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Transmon XY Correlated Disorder MBL"
+message: "If you use this repository, please cite the associated manuscript when available."
+type: dataset
+authors:
+  - family-names: "Girao Souza"
+    given-names: "Thiago R."
+  - family-names: "Saguia"
+    given-names: "Andreia"
+  - family-names: "Santos"
+    given-names: "Alan C."
+  - family-names: "Sarandy"
+    given-names: "Marcelo S."
+version: 0.1.0
+date-released: "2026-07-13"
+abstract: "Processed theoretical data, scripts, notebooks, and figures for a manuscript in preparation on many-body localization diagnostics in an effective transmon/XY model with correlated disorder."
+keywords:
+  - many-body localization
+  - transmon
+  - XY model
+  - correlated disorder
+  - entanglement
+  - domain-wall dynamics

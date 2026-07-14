@@ -1,0 +1,12 @@
+{
+  "observables": [
+    "dynamic_abs_dM_raw_gradient",
+    "dynamic_abs_dM_tanh_derivative",
+    "static_VarS2",
+    "static_VarSvN",
+    "static_stdS2",
+    "static_stdSvN"
+  ],
+  "n_peak_rows": 109,
+  "n_drift_rows": 80
+}
