@@ -1,12 +1,9 @@
 # Transmon XY Correlated Disorder MBL
 
-This repository accompanies a manuscript in preparation on many-body localization diagnostics in an effective transmon/XY model with correlated disorder.
+This repository accompanies a manuscript on many-body localization diagnostics in an effective transmon/XY model with correlated disorder.
 
 The notebooks and scripts are intended to reproduce the theoretical figures in the main text and supplement from processed CSV data.
 
-The complete raw production outputs and restart files are not included because they are large. Full production runs require high-performance computing resources.
-
-This repository does not include Trotter, Qiskit, or hardware-simulation materials.
 
 ## Contents
 
