@@ -8,11 +8,19 @@ This folder contains processed data used to reproduce the theoretical figures.
 
 ## Dynamic summaries
 
-`data/processed/dynamics/` contains aggregated domain-wall memory summaries for L = 8, 10, 12, 14, and 16. These files include the disorder axis, state labels, late-time memory estimates, and associated summary statistics.
+`data/processed/dynamics/final_time_memory.csv` is the single canonical dynamic
+table. It contains the domain-wall memory evaluated at `t = 320 ns` for
+`L = 8, 10, 12, 14, 16`, with one row per disorder value and size. The file
+stores the paired-orientation disorder mean, standard deviation, SEM, sample
+count, and physical final time. No temporal average is included.
 
 ## Plot data and fit parameters
 
-`data/processed/fits/` contains compact CSV files used directly by the plotting scripts, including static entropy/variance data, dynamic memory data, tanh-fit parameters for the dynamic response, and static variance peak values used in captions.
+`data/processed/fits/` contains compact CSV files used directly by the plotting
+scripts. Dynamic files provide the final-time tanh parameters, dense memory-fit
+curves, dense absolute-derivative curves, and classified crossings. Static files
+provide the entropy/variance curves and fit information used by the static
+figures.
 
 ## Finite-size pseudocritical points
 
